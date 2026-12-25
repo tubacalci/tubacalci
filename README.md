@@ -13,7 +13,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tubaclc">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://medium.com/@tubacalci">Medium</a> &nbsp;·&nbsp;
   <a href="mailto:tubacalci@hotmail.com">Email</a>
 </p>
 
