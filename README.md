@@ -1,4 +1,7 @@
-<img src="https://raw.githubusercontent.com/tubacalci/tubacalci/output/banner.svg" width="100%" alt="Pixel art Istanbul skyline at sunset. Tuba Çalcı, Software Engineer." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tubacalci/tubacalci/output/banner-dark.svg" />
+  <img src="https://raw.githubusercontent.com/tubacalci/tubacalci/output/banner-light.svg" width="100%" alt="Pixel art Istanbul skyline. Tuba Çalcı, Software Engineer." />
+</picture>
 
 <p align="center">I build AI products and apps, from idea to release.</p>
 
@@ -13,3 +16,8 @@
   <a href="https://medium.com/@tubacalci">Medium</a> &nbsp;·&nbsp;
   <a href="mailto:tubacalci@hotmail.com">Email</a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tubacalci/tubacalci/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/tubacalci/tubacalci/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions" />
+</picture>
